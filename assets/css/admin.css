@@ -1,0 +1,122 @@
+/* LetSDesign Testimonials - Admin */
+
+.letsdesign-shortcode-box {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.letsdesign-shortcode-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 13px;
+  background: #f5f5f5;
+}
+
+.letsdesign-color-picker {
+  height: 40px !important;
+}
+
+.letsdesign-item {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.letsdesign-item-title {
+  margin: -16px -16px 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+  cursor: move;
+  user-select: none;
+  background: linear-gradient(90deg, #f0f0f0 0%, transparent 100%);
+  border-radius: 3px 3px 0 0;
+}
+
+.letsdesign-item-title:hover {
+  background: linear-gradient(90deg, #e6e6e6 0%, transparent 100%);
+}
+
+.letsdesign-item-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 24px;
+}
+
+@media (max-width: 782px) {
+  .letsdesign-item-grid { grid-template-columns: 1fr; }
+}
+
+.letsdesign-field {
+  margin-bottom: 14px;
+}
+
+.letsdesign-field > label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.letsdesign-field input[type="text"],
+.letsdesign-field input[type="number"],
+.letsdesign-field textarea,
+.letsdesign-field select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.letsdesign-field--inline {
+  display: flex;
+  gap: 16px;
+}
+
+.letsdesign-field--inline > div {
+  flex: 1;
+}
+
+.letsdesign-image-preview {
+  margin-bottom: 8px;
+  max-width: 200px;
+  min-height: 0;
+}
+
+.letsdesign-image-preview img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  display: block;
+}
+
+.letsdesign-remove-item {
+  color: #b32d2e;
+  border-color: #b32d2e;
+}
+
+.letsdesign-remove-item:hover {
+  background: #b32d2e;
+  color: #fff;
+}
+
+#letsdesign-items-container {
+  position: relative;
+}
+
+.sortable-placeholder {
+  background: #e8f4f8;
+  border: 2px dashed #0073aa;
+  border-radius: 4px;
+  height: 120px;
+  margin-bottom: 16px;
+  display: block;
+}

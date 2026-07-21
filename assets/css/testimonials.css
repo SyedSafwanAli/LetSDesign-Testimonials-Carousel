@@ -1,0 +1,221 @@
+/* LetSDesign Testimonials Carousel - Frontend */
+
+.ld-testi-wrapper {
+  --ld-testi-color: #7b5ea7;
+  --ld-testi-star: #f5b301;
+  position: relative;
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 64px;
+  box-sizing: border-box;
+  background: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Viewport clips; the track slides inside it */
+.ld-testi__viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.ld-testi__track {
+  display: flex;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+
+.ld-testi__slide {
+  flex: 0 0 100%;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding: 40px 8px;
+}
+
+/* Left: image + product name */
+.ld-testi__media {
+  flex: 0 0 40%;
+  max-width: 40%;
+  text-align: center;
+}
+
+.ld-testi__image img {
+  max-width: 280px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.ld-testi__product {
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 0.3px;
+  color: #1a1a1a;
+  text-transform: uppercase;
+  text-decoration: underline;
+}
+
+a.ld-testi__product:hover {
+  color: var(--ld-testi-color);
+}
+
+/* Right: review content */
+.ld-testi__content {
+  flex: 1 1 60%;
+  min-width: 0;
+}
+
+.ld-testi__title {
+  margin: 0 0 18px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.ld-testi__review {
+  font-size: 17px;
+  line-height: 1.7;
+  font-style: italic;
+  color: #333;
+}
+
+.ld-testi__review p {
+  margin: 0 0 14px;
+}
+
+.ld-testi__disclaimer {
+  margin: 8px 0 18px;
+  font-size: 14px;
+  font-style: italic;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Stars */
+.ld-testi__stars {
+  display: flex;
+  gap: 4px;
+  margin: 8px 0 18px;
+}
+
+.ld-testi__star {
+  fill: #d9d9d9;
+}
+
+.ld-testi__star--on {
+  fill: var(--ld-testi-star);
+}
+
+.ld-testi__customer {
+  margin: 0 0 14px;
+  font-size: 16px;
+  color: #1a1a1a;
+}
+
+.ld-testi__more {
+  display: inline-block;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1a1a1a;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 1px;
+}
+
+.ld-testi__more:hover {
+  color: var(--ld-testi-color);
+}
+
+/* Arrows */
+.ld-testi__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid #cfcfcf;
+  background: #fff;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 5;
+  padding: 0;
+  transition: all 0.25s ease;
+}
+
+.ld-testi__arrow:hover {
+  border-color: var(--ld-testi-color);
+  color: var(--ld-testi-color);
+}
+
+.ld-testi__arrow--prev { left: 8px; }
+.ld-testi__arrow--next { right: 8px; }
+
+/* Dots */
+.ld-testi__dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 0 20px;
+}
+
+.ld-testi__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ddd;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ld-testi__dot:hover { background: #bbb; }
+
+.ld-testi__dot.active {
+  background: var(--ld-testi-color);
+  width: 30px;
+  border-radius: 5px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .ld-testi-wrapper { padding: 0 52px; }
+
+  .ld-testi__slide {
+    flex-direction: column;
+    text-align: center;
+    gap: 28px;
+    padding: 32px 8px;
+  }
+
+  .ld-testi__media,
+  .ld-testi__content {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .ld-testi__stars { justify-content: center; }
+
+  .ld-testi__title { font-size: 22px; }
+}
+
+@media (max-width: 480px) {
+  .ld-testi-wrapper { padding: 0 40px; }
+
+  .ld-testi__arrow {
+    width: 38px;
+    height: 38px;
+  }
+
+  .ld-testi__review { font-size: 15px; }
+}

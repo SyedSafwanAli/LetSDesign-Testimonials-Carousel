@@ -1,0 +1,10 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+._*
+
+# Dependencies (not used yet)
+node_modules/
+vendor/
